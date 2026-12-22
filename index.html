@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Моё портфолио</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <nav class="navbar">
+
+    <a href="#home" class="logo">MY PORTFOLIO</a>
+
+    <div class="nav-links">
+        <a href="#home">Главная</a>
+        <a href="#projects">Проекты</a>
+        <a href="#contacts">Контакты</a>
+    </div>
+
+   
+<div class="settings-menu">
+
+    <button
+        id="settingsButton"
+        class="settings-button"
+        aria-expanded="false"
+        aria-controls="settingsPanel">
+        ⚙️ Настройки
+    </button>
+
+    <div id="settingsPanel" class="settings-panel">
+
+        <label for="themeSelect">Тема сайта</label>
+
+        <select id="themeSelect" class="theme-select">
+            <option value="system">🖥️ Системная</option>
+            <option value="light">☀️ Светлая</option>
+            <option value="dark">🌙 Тёмная</option>
+        </select>
+
+    </div>
+
+</div>
+
+</nav>
+
+        <h1>Привет! Я начинающий разработчик</h1>
+
+        <p>Меня интересуют программирование,
+           электроника и современные технологии.</p>
+
+        <h2 id="projects">Мои проекты</h2>
+
+        <div class="projects">
+
+            <div class="card">
+                <h3>Arduino</h3>
+                <p>Мои проекты в области электроники.</p>
+            </div>
+
+            <div class="card">
+                <h3>Python</h3>
+                <p>Изучение программирования.</p>
+            </div>
+
+            <div class="card">
+                <h3>Веб-разработка</h3>
+                <p>Создание сайтов с HTML и CSS.</p>
+            </div>
+
+        </div>
+
+        <h2>Моя цель</h2>
+
+        <p>Стать хорошим разработчиком
+           и создавать интересные проекты.</p>
+
+        <a href="#projects" class="button">Мои проекты</a>
+
+        <footer>
+            <p>Моё портфолио · 2026</p>
+        </footer>
+
+    </div>
+<script src="script.js"></script>
+</body>
+</html>

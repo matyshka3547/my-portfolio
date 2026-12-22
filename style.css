@@ -1,0 +1,411 @@
+
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #03050a;
+    color: white;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+
+
+h1 {
+    color: #38bdf8;
+    font-size: 40px;
+}
+
+h2 {
+    color: #38bdf8;
+    margin-top: 40px;
+}
+
+h3 {
+    color: #38bdf8;
+}
+
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    margin-bottom: 40px;
+    border-bottom: 1px solid #334155;
+    gap: 20px;
+}
+
+
+
+.logo {
+    color: #38bdf8;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #c084fc;
+}
+
+
+
+.projects {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background-color: #1e293b;
+    padding: 25px;
+    border-radius: 15px;
+    flex: 1 1 220px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    background-color: #334155;
+}
+
+
+.button {
+    display: inline-block;
+    background-color: #0284c7;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: #38bdf8;
+}
+
+
+
+.action-button {
+    background-color: #9333ea;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.action-button:hover {
+    background-color: #c084fc;
+}
+
+
+
+.theme-button {
+    background-color: #334155;
+    color: white;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.theme-button:hover {
+    background-color: #475569;
+}
+
+
+
+footer {
+    margin-top: 60px;
+    color: #94a3b8;
+    text-align: center;
+}
+
+
+body.light-theme {
+    background-color: #f1f5f9;
+    color: #0f172a;
+}
+
+
+
+.light-theme h1,
+.light-theme h2 {
+    color: #9333ea;
+}
+
+.light-theme h3 {
+    color: #0369a1;
+}
+
+
+
+.light-theme .card {
+    background-color: white;
+    color: #0f172a;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.light-theme .card:hover {
+    background-color: #e2e8f0;
+}
+
+
+
+.light-theme .nav-links a {
+    color: #0f172a;
+}
+
+.light-theme .nav-links a:hover {
+    color: #9333ea;
+}
+
+.light-theme .navbar {
+    border-bottom-color: #cbd5e1;
+}
+
+.light-theme .logo {
+    color: #9333ea;
+}
+
+
+
+.light-theme .theme-button {
+    background-color: #e2e8f0;
+    color: #0f172a;
+}
+
+.light-theme .theme-button:hover {
+    background-color: #cbd5e1;
+}
+
+/* Подвал */
+
+.light-theme footer {
+    color: #475569;
+}
+
+
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .projects {
+        flex-direction: column;
+    }
+
+}
+body.light-theme,
+body.light-theme * {
+    color: #000000 !important;
+}
+
+
+.theme-select {
+    background-color: #334155;
+    color: white;
+    padding: 10px 14px;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.theme-select option {
+    background-color: #1e293b;
+    color: white;
+}
+
+.light-theme .theme-select {
+    background-color: white;
+    color: black;
+    border-color: #cbd5e1;
+}
+
+.light-theme .theme-select option {
+    background-color: white;
+    color: black;
+}
+
+/* Меню настроек */
+
+.settings-menu {
+    position: relative;
+}
+
+.settings-button {
+    background-color: #334155;
+    color: white;
+    padding: 11px 16px;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.settings-button:hover {
+    background-color: #475569;
+}
+
+/* Выпадающая панель */
+
+.settings-panel {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    width: 240px;
+    padding: 0 14px;
+    background-color: #1e293b;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    z-index: 100;
+
+    max-height: 0;
+    opacity: 0;
+    visibility: hidden;
+    overflow: hidden;
+    transform: translateY(-8px);
+
+    transition:
+        max-height 0.3s ease,
+        opacity 0.3s ease,
+        transform 0.3s ease,
+        padding 0.3s ease;
+}
+
+/* Открытое меню */
+
+.settings-panel.open {
+    max-height: 150px;
+    padding: 14px;
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    border-color: #475569;
+}
+
+.settings-panel label {
+    display: block;
+    margin-bottom: 10px;
+    color: white;
+    font-size: 14px;
+}
+
+.settings-panel .theme-select {
+    width: 100%;
+    background-color: #334155;
+    color: white;
+}
+
+/* Светлая тема */
+
+.light-theme .settings-button {
+    background-color: #e2e8f0;
+    color: #000;
+}
+
+.light-theme .settings-panel {
+    background-color: #ffffff;
+    border-color: #cbd5e1;
+}
+
+.light-theme .settings-panel label {
+    color: #000;
+}
+
+.light-theme .settings-panel .theme-select {
+    background-color: #f1f5f9;
+    color: #000;
+}
+
+/* Мобильная версия */
+
+@media (max-width: 600px) {
+
+    .container {
+        padding: 24px 16px;
+    }
+
+    .navbar {
+        flex-direction: row;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 14px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .settings-menu {
+        margin-left: auto;
+    }
+
+    .projects {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: clamp(28px, 8vw, 36px);
+    }
+
+}
